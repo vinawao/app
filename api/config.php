@@ -108,10 +108,10 @@ $CONFIG = [
 
     // Playlist sources - URLs to load playlists from
     'playlists' => [
-        'https://php-8-5.vercel.app/mp2.php',
-        'https://dplay.denstv.workers.dev/m3u/dplay_tambahan.txt',
-        'https://2026.denstv.workers.dev/playlist/BeeTVDASH.m3u',
-        'https://vinawao.github.io/project/playlists/rctiplus_prox.m3u',
+        '',
+        '',
+        '',
+        'https://vinawao.github.io/project/playlists/rctiplus.m3u',
         'kosong-m3u'
     ],
 
